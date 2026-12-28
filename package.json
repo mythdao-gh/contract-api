@@ -65,7 +65,7 @@
     "ethers": "^6.17.0",
     "level-js": "*",
     "localforage": "*",
-    "@mythdao/flow-encoding": "github:mythdao-gh/encoding#044665dddbbf81259189dde3d7a66658c9d7faf6"
+    "@mythdao/flow-encoding": "github:mythdao-gh/encoding#0e48a56a42469b5957a54f2cee23d69ff2f5cf58"
   },
   "devDependencies": {
     "@railgun-community/wallet": "11.3.5",
